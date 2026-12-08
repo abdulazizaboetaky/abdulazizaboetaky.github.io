@@ -147,12 +147,9 @@ footer a:hover{color:var(--ink)}
 </header>
 
 <section class="hero">
-  <!-- VIDEO PLACEHOLDER: when the motion clip arrives, save it as /media/hero.mp4 (muted, looping, <=6s, <=2MB)
-       and set it here. Until then the poster image shows and nothing is downloaded. -->
+  <!-- HERO LOOP: /media/hero.mp4 (silent, 12s, 960x540, 479KB). Desktop only, from 768px up; phones keep the poster. -->
   <img class="hero-bg" src="/img/hero-poster.jpg" srcset="/img/hero-poster-800.jpg 800w, /img/hero-poster.jpg 1400w" sizes="100vw" width="1400" height="875" alt="" fetchpriority="high" decoding="async">
-  <video class="hero-vid" id="heroVid" muted loop playsinline preload="none" poster="/img/hero-poster.jpg" aria-hidden="true" tabindex="-1">
-    <source src="/media/hero.mp4" type="video/mp4">
-  </video>
+  <video class="hero-vid" id="heroVid" muted loop playsinline preload="none" poster="/img/hero-poster.jpg" aria-hidden="true" tabindex="-1"></video>
   <div class="wrap">
     <span class="tag"><b>طنطا، مصر</b> · تصميم وبناء مواقع</span>
     <h1>ببني مواقع بتخلّي النشاط المصري <em>يبيع أونلاين</em>.</h1>
@@ -320,9 +317,12 @@ footer a:hover{color:var(--ink)}
   on();addEventListener('scroll',on,{passive:true});
   var y=document.getElementById('y');if(y)y.textContent=new Date().getFullYear();
   var v=document.getElementById('heroVid');
-  if(v&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  var c=navigator.connection||{};
+  var light=!c.saveData&&!/2g/.test(c.effectiveType||'');
+  if(v&&light&&matchMedia('(min-width:768px)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    v.innerHTML='<source src="/media/hero.mp4" type="video/mp4">';
     v.addEventListener('playing',function(){v.classList.add('ready')},{once:true});
-    var p=v.play();if(p&&p.catch)p.catch(function(){});
+    v.load();var p=v.play();if(p&&p.catch)p.catch(function(){});
   }
 })();
 </script>
