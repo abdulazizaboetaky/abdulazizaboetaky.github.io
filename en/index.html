@@ -53,9 +53,9 @@ h3{font-size:clamp(20px,2.6vw,26px);line-height:1.2}
 .btn-g:hover{background:rgba(255,255,255,.1)}
 /* hero */
 .hero{position:relative;isolation:isolate;min-height:100svh;display:flex;align-items:flex-end;padding:clamp(96px,18vh,180px) 0 clamp(36px,6vh,64px)}
-.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;z-index:-3;opacity:.5;filter:saturate(1.06) contrast(1.03) blur(.5px)}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;z-index:-3;opacity:.42;filter:saturate(1.06) contrast(1.03) blur(.5px)}
 .hero-vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:0;transition:opacity .8s}
-.hero-vid.ready{opacity:.62}
+.hero-vid.ready{opacity:.34}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,8,10,.66) 0%,rgba(8,8,10,.22) 26%,rgba(8,8,10,.78) 62%,rgba(8,8,10,.95) 86%,var(--bg) 100%),radial-gradient(90% 60% at 50% 100%,rgba(8,8,10,.9),transparent 70%)}
 .tag{display:inline-flex;align-items:center;gap:9px;font-size:13.5px;font-weight:700;letter-spacing:.02em;color:#e8e2d8;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);padding:7px 15px;border-radius:999px;margin-bottom:22px}
 .tag b{color:var(--acc2);font-weight:800}
@@ -66,10 +66,10 @@ h3{font-size:clamp(20px,2.6vw,26px);line-height:1.2}
 .stats{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:34px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);color:var(--mut);font-size:14.5px;font-weight:700}
 .stats b{color:var(--ink)}
 /* sections */
-section{padding:clamp(56px,8vw,104px) 0}
+section{padding:clamp(48px,6.5vw,88px) 0}
 .eyebrow{display:flex;align-items:center;gap:10px;color:var(--acc);font-weight:800;font-size:13.5px;letter-spacing:.12em;margin-bottom:14px}
 .eyebrow::before{content:"";width:26px;height:1px;background:var(--acc);opacity:.7}
-.head{display:grid;gap:14px;margin-bottom:clamp(30px,5vw,52px)}
+.head{display:grid;gap:12px;margin-bottom:clamp(26px,4vw,44px)}
 .head p{color:var(--mut);max-width:62ch;font-size:16.5px}
 /* demos */
 .demos{display:grid;gap:clamp(26px,4vw,40px)}
@@ -209,7 +209,7 @@ footer a:hover{color:var(--ink)}
         </div>
         <div class="body">
           <span class="meta">Cafe · Zagazig</span>
-          <h3>44 CAFE</h3>
+          <h3><span dir="ltr">44 CAFE</span></h3>
           <p>Menu and hours, a WhatsApp order button, and a fixed call bar on mobile.</p>
           <a class="go" href="https://44cafe-zagazig-irw.surge.sh/" target="_blank" rel="noopener">Open the site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
         </div>
