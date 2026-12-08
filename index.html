@@ -84,18 +84,6 @@ section{padding:clamp(56px,8vw,104px) 0}
 .go{display:inline-flex;align-items:center;gap:8px;font-weight:800;color:var(--acc);margin-top:4px}
 .go:hover{color:var(--acc2)}
 .go svg{width:16px;height:16px}
-/* reel */
-.reel{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-.clip{display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#101012;transition:border-color .2s,transform .2s}
-.clip:hover{border-color:rgba(233,180,76,.5);transform:translateY(-2px)}
-.clip .thumb{position:relative;aspect-ratio:16/9;background:#15151a;overflow:hidden}
-.clip .thumb img{width:100%;height:100%;object-fit:cover}
-.clip .play{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.45))}
-.clip .play span{width:42px;height:42px;border-radius:999px;background:rgba(255,255,255,.92);display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.4)}
-.clip .play svg{width:16px;height:16px;fill:#12100c;margin-inline-start:2px}
-.clip .txt{padding:12px 13px 14px;display:grid;gap:5px}
-.clip .ch{font-size:12.5px;font-weight:800;color:var(--acc);letter-spacing:.02em}
-.clip .t{font-size:14.5px;line-height:1.45;color:#e9e4dc;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 /* process */
 .steps{display:grid;gap:18px;counter-reset:s}
 .step{display:grid;gap:8px;padding:22px 22px 24px;border:1px solid var(--line);border-radius:var(--r);background:rgba(255,255,255,.025)}
@@ -120,7 +108,6 @@ footer a:hover{color:var(--ink)}
   .demos{grid-template-columns:repeat(2,1fr)}
   .demos .demo:first-child{grid-column:1 / -1}
   .demos .demo:first-child .shot img{aspect-ratio:16/8.2}
-  .reel{grid-template-columns:repeat(3,1fr);gap:16px}
   .steps{grid-template-columns:repeat(3,1fr)}
   .contact .wrap{grid-template-columns:1.15fr .85fr;align-items:center;gap:40px}
 }
@@ -138,7 +125,7 @@ footer a:hover{color:var(--ink)}
     <a class="brand" href="/"><i aria-hidden="true"></i> عبدالعزيز أبوعتاقي</a>
     <nav>
       <a href="#work">المواقع</a>
-      <a href="#reel">الشغل المنشور</a>
+      <a href="#deliver">إيه اللي بتاخده</a>
       <a href="#how">طريقة الشغل</a>
       <a href="#contact">تواصل</a>
     </nav>
@@ -152,8 +139,8 @@ footer a:hover{color:var(--ink)}
   <video class="hero-vid" id="heroVid" muted loop playsinline preload="none" poster="/img/hero-poster.jpg" aria-hidden="true" tabindex="-1"></video>
   <div class="wrap">
     <span class="tag"><b>طنطا، مصر</b> · تصميم وبناء مواقع</span>
-    <h1>ببني مواقع بتخلّي النشاط المصري <em>يبيع أونلاين</em>.</h1>
-    <p>تصميم وبناء من الصفر: صفحات سريعة، عربي وإنجليزي، وكل زرار فيها شغّال. للنشاطات والشركات اللي عايزة عملاء — مش مجرد شكل.</p>
+    <h1>ببني مواقع وإعلانات فيديو بتجيب عملاء <em>للنشاط المصري</em>.</h1>
+    <p>موقع سريع بيظهر على جوجل، وإعلان ٣٠ ثانية بيوقّف السكرول. للنشاطات والشركات اللي عايزة عملاء، مش مجرد شكل.</p>
     <div class="cta">
       <a class="btn btn-p" href="https://wa.me/201037920479?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%B4%D8%BA%D9%84%D9%83%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.48 1.34 5L2 22l5.2-1.36a9.9 9.9 0 0 0 4.84 1.25h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm5.8 14.06c-.24.68-1.4 1.3-1.93 1.35-.5.05-.98.23-2.8-.58-2.2-.98-3.6-3.28-3.7-3.43-.1-.15-.9-1.2-.9-2.3 0-1.08.57-1.6.77-1.83.2-.22.44-.28.6-.28h.42c.14 0 .32-.05.5.38.18.44.63 1.53.68 1.64.06.12.1.25.02.4-.08.16-.14.25-.28.4-.14.15-.3.33-.42.44-.14.13-.28.28-.12.55.16.27.7 1.15 1.5 1.86 1.03.92 1.9 1.2 2.17 1.34.27.13.42.11.58-.07.16-.18.68-.79.86-1.06.18-.27.36-.22.6-.13.25.09 1.55.73 1.82.86.27.14.45.2.51.31.06.11.06.65-.18 1.33Z"/></svg>
@@ -165,10 +152,10 @@ footer a:hover{color:var(--ink)}
       </a>
     </div>
     <div class="stats">
-      <span><b>٣</b> مواقع لايف</span>
-      <span><b>٦</b> قنوات عليها شغل منشور</span>
+      <span><b>٦</b> مواقع مبنية بكود</span>
+      <span>موقع <b>+</b> إعلان ٣٠ ثانية</span>
       <span>عربي <b>+</b> إنجليزي</span>
-      <span>الصفحة كلها <b>٣٠</b> كيلوبايت</span>
+      <span>التسليم <b>٥</b> أيام</span>
     </div>
   </div>
 </section>
@@ -176,83 +163,100 @@ footer a:hover{color:var(--ink)}
 <section id="work">
   <div class="wrap">
     <div class="head">
-      <div class="eyebrow">نماذج من تنفيذنا</div>
+      <div class="eyebrow">شغل اتعمل فعلًا</div>
       <h2>مواقع شغالة على النت دلوقتي.</h2>
-      <p>دي نماذج تنفيذ بنيناها بنفسنا كعرض لشغلنا — مش عملاء. كل لينك بيفتح الموقع الحقيقي، ومن غير أي أرقام أو كلام مش حقيقي.</p>
+      <p>ستة مواقع مبنية بكود، وكل لينك بيفتح الموقع الحقيقي. ومكتوب على كل كارت وصفه بالظبط: نسخة تجريبية للعميل، إعادة تصميم لموقع قائم، أو نموذج تنفيذ.</p>
     </div>
     <div class="demos">
       <article class="demo">
         <div class="shot">
-          <img src="/img/demo-profitfit.jpg" width="900" height="562" alt="لقطة من موقع ProFit Fitness — جيم في طنطا" loading="lazy" decoding="async">
-          <span class="badge">نموذج تنفيذ</span>
+          <img src="/img/site-ebn.jpg" width="760" height="368" alt="لقطة من موقع مطعم ابن المهندس — مطعم في طنطا" loading="lazy" decoding="async">
+          <span class="badge">نسخة تجريبية للعميل</span>
         </div>
         <div class="body">
-          <span class="meta">نادي رياضي · طنطا</span>
-          <h3>ProFit Fitness</h3>
-          <p>صفحة تعريف بالجيم، البرامج والمواعيد، وزرار واتساب للاشتراك.</p>
-          <a class="go" href="https://profitfit-tanta-gym.surge.sh/" target="_blank" rel="noopener">افتح الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+          <span class="meta">مطعم · كريب وبيتزا · طنطا</span>
+          <h3>مطعم ابن المهندس</h3>
+          <p>منيو كامل بالأسعار، وصفحة تواصل، وأزرار طلب من الموقع مباشرة.</p>
+          <a class="go" href="https://ebn-elmohandes.surge.sh/" target="_blank" rel="noopener">افتح الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
         </div>
       </article>
       <article class="demo">
         <div class="shot">
-          <img src="/img/demo-almaksoud.jpg" width="900" height="562" alt="لقطة من موقع مول موبيليات المقصود — أثاث في طنطا" loading="lazy" decoding="async">
-          <span class="badge">نموذج تنفيذ</span>
+          <img src="/img/site-alalmania.jpg" width="760" height="368" alt="لقطة من موقع الألمانية لمكافحة الحشرات" loading="lazy" decoding="async">
+          <span class="badge">إعادة تصميم لموقع شركة قائمة</span>
         </div>
         <div class="body">
-          <span class="meta">معرض أثاث · طنطا</span>
-          <h3>مول موبيليات المقصود</h3>
-          <p>كتالوج أقسام وغرف بصور من المعرض، وتواصل مباشر على واتساب.</p>
-          <a class="go" href="https://almaksoud-furniture-tanta.surge.sh/" target="_blank" rel="noopener">افتح الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+          <span class="meta">مكافحة حشرات · طنطا والقاهرة والإسكندرية</span>
+          <h3>الألمانية لمكافحة الحشرات</h3>
+          <p>خدمات ومناطق ومقالات وأسئلة شائعة، مع حجز معاينة مجانية واتصال وواتساب.</p>
+          <a class="go" href="https://alalmania.netlify.app/" target="_blank" rel="noopener">افتح الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
         </div>
       </article>
       <article class="demo">
         <div class="shot">
-          <img src="/img/demo-elsamah.jpg" width="900" height="562" alt="لقطة من موقع معرض السماح للأثاث المكتبي" loading="lazy" decoding="async">
+          <img src="/img/site-germanappliance.jpg" width="760" height="368" alt="لقطة من موقع المؤسسة الألمانية لصيانة الأجهزة المنزلية" loading="lazy" decoding="async">
           <span class="badge">نموذج تنفيذ</span>
         </div>
         <div class="body">
-          <span class="meta">أثاث مكتبي · طنطا</span>
-          <h3>معرض السماح للأثاث المكتبي</h3>
-          <p>صفحة تجهيز مكاتب وشركات: أقسام المنتجات وطلب عرض سعر في خطوتين.</p>
-          <a class="go" href="https://elsamah-office-furniture-tanta.surge.sh/" target="_blank" rel="noopener">افتح الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+          <span class="meta">صيانة أجهزة منزلية · مصر</span>
+          <h3>المؤسسة الألمانية لصيانة الأجهزة</h3>
+          <p>حجز زيارة باختيار الجهاز، ومتابعة الطلب، وصفحات خدمات ومناطق وأسئلة شائعة.</p>
+          <a class="go" href="https://german-homecare-eg.surge.sh/" target="_blank" rel="noopener">افتح الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+      </article>
+      <article class="demo">
+        <div class="shot">
+          <img src="/img/site-44cafe.jpg" width="760" height="368" alt="لقطة من موقع 44 CAFE — كافيه في الزقازيق" loading="lazy" decoding="async">
+          <span class="badge">نموذج تنفيذ</span>
+        </div>
+        <div class="body">
+          <span class="meta">كافيه · الزقازيق</span>
+          <h3>44 CAFE</h3>
+          <p>منيو ومواعيد، وزرار طلب على واتساب، وشريط اتصال ثابت على الموبايل.</p>
+          <a class="go" href="https://44cafe-zagazig-irw.surge.sh/" target="_blank" rel="noopener">افتح الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+      </article>
+      <article class="demo">
+        <div class="shot">
+          <img src="/img/site-maxgym.jpg" width="760" height="368" alt="لقطة من موقع Max gym — جيم في طنطا" loading="lazy" decoding="async">
+          <span class="badge">نموذج تنفيذ</span>
+        </div>
+        <div class="body">
+          <span class="meta">جيم · طنطا</span>
+          <h3>Max gym</h3>
+          <p>صور الجيم والاشتراكات، ورقم مباشر للاتصال والاستفسار.</p>
+          <a class="go" href="https://maxgym-tanta-su5.surge.sh/" target="_blank" rel="noopener">افتح الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+      </article>
+      <article class="demo">
+        <div class="shot">
+          <img src="/img/site-alnoor.jpg" width="760" height="368" alt="لقطة من موقع عيادة النور — عيادة في طنطا" loading="lazy" decoding="async">
+          <span class="badge">نموذج تنفيذ</span>
+        </div>
+        <div class="body">
+          <span class="meta">عيادة · طنطا</span>
+          <h3>عيادة النور</h3>
+          <p>صفحة العيادة، والحجز والاستفسار عن المواعيد في خطوة واحدة.</p>
+          <a class="go" href="https://ayadaalnwr-tanta-446.surge.sh/" target="_blank" rel="noopener">افتح الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
         </div>
       </article>
     </div>
   </div>
 </section>
 
-<section id="reel">
+<!-- ADS-SLOT: قسم إعلانات الفيديو (إعلان كارما) بيتحط هنا أول ما الملف يوصل -->
+
+<section id="deliver">
   <div class="wrap">
     <div class="head">
-      <div class="eyebrow">شغل منشور</div>
-      <h2>فيديوهات على قنوات شغّالة.</h2>
-      <p>محتوى بننتجه وننشره على قنواتنا — كل كارت بيفتح الفيديو نفسه على القناة.</p>
+      <div class="eyebrow">إيه اللي بتاخده</div>
+      <h2>حاجة واحدة كاملة، مش شغل مقطّع.</h2>
+      <p>الباقة واضحة من الأول، والتسليم ٥ أيام.</p>
     </div>
-    <div class="reel">
-      <a class="clip" href="https://www.youtube.com/watch?v=M24T1ezX6L4" target="_blank" rel="noopener">
-        <div class="thumb"><img src="https://i.ytimg.com/vi/M24T1ezX6L4/hqdefault.jpg" width="480" height="360" alt="" loading="lazy" decoding="async"><div class="play"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></div></div>
-        <div class="txt"><span class="ch">حكايات الناس</span><span class="t">باعت كل دهبها عشان تعلّم ابنها.. وبعد ٧ سنين بكت من اللي عمله</span></div>
-      </a>
-      <a class="clip" href="https://www.youtube.com/watch?v=dRnRMUEoTkk" target="_blank" rel="noopener">
-        <div class="thumb"><img src="https://i.ytimg.com/vi/dRnRMUEoTkk/hqdefault.jpg" width="480" height="360" alt="" loading="lazy" decoding="async"><div class="play"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></div></div>
-        <div class="txt"><span class="ch">توازن</span><span class="t">٤ كلمات بتلخّص الأكل الصحي</span></div>
-      </a>
-      <a class="clip" href="https://www.youtube.com/watch?v=kBZhX1gc71E" target="_blank" rel="noopener">
-        <div class="thumb"><img src="https://i.ytimg.com/vi/kBZhX1gc71E/hqdefault.jpg" width="480" height="360" alt="" loading="lazy" decoding="async"><div class="play"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></div></div>
-        <div class="txt"><span class="ch">رصيد</span><span class="t">بتصميم واحد بيع للعالم: الطباعة عند الطلب خطوة بخطوة</span></div>
-      </a>
-      <a class="clip" href="https://www.youtube.com/watch?v=N8EIzmf1Yng" target="_blank" rel="noopener">
-        <div class="thumb"><img src="https://i.ytimg.com/vi/N8EIzmf1Yng/hqdefault.jpg" width="480" height="360" alt="" loading="lazy" decoding="async"><div class="play"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></div></div>
-        <div class="txt"><span class="ch">المستوى صفر</span><span class="t">تنشر كتابًا دون مخزون: ٦ خطوات من الفكرة إلى النشر</span></div>
-      </a>
-      <a class="clip" href="https://www.youtube.com/watch?v=LP5THhmEkCI" target="_blank" rel="noopener">
-        <div class="thumb"><img src="https://i.ytimg.com/vi/LP5THhmEkCI/hqdefault.jpg" width="480" height="360" alt="" loading="lazy" decoding="async"><div class="play"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></div></div>
-        <div class="txt"><span class="ch">خلف الكادر</span><span class="t">سافرت لتنقذ تنينها... لكن هل عرفته؟</span></div>
-      </a>
-      <a class="clip" href="https://www.youtube.com/watch?v=0nDDax4YSKk" target="_blank" rel="noopener">
-        <div class="thumb"><img src="https://i.ytimg.com/vi/0nDDax4YSKk/hqdefault.jpg" width="480" height="360" alt="" loading="lazy" decoding="async"><div class="play"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></div></div>
-        <div class="txt"><span class="ch">هانابي</span><span class="t">ملك لا يُهزم هزمته فتاة عمياء — قصة ميروم وكوموجي</span></div>
-      </a>
+    <div class="steps">
+      <div class="step"><b>٠١</b><h3>موقعك</h3><p>صفحة سريعة عربي وإنجليزي، كل زرار فيها شغّال، وبتظهر على جوجل.</p></div>
+      <div class="step"><b>٠٢</b><h3>فيديو ٣٠ ثانية</h3><p>إعلان لنشاطك جاهز للنشر على فيسبوك وانستجرام وتيك توك.</p></div>
+      <div class="step"><b>٠٣</b><h3>ملف جوجل</h3><p>نشاطك مسجّل على خرائط جوجل، عشان اللي يدوّر عليك يلاقيك.</p></div>
     </div>
   </div>
 </section>
@@ -308,7 +312,7 @@ footer a:hover{color:var(--ink)}
 </footer>
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"عبدالعزيز محمد عبدالعزيز أبوعتاقي","alternateName":["Abdulaziz Mohamed Abdelaziz Abo Etaky","Abdulaziz Abo Etaky","عبدالعزيز أبوعتاقي"],"jobTitle":"مطوّر ومصمم مواقع","description":"يبني مواقع للنشاطات والشركات المصرية: تصميم وبناء، عربي وإنجليزي، سريعة على الموبايل.","url":"https://abdulazizaboetaky.github.io/","image":"https://abdulazizaboetaky.github.io/img/hero-poster.jpg","telephone":"+201037920479","email":"abdulazezmmm89@gmail.com","address":{"@type":"PostalAddress","addressLocality":"طنطا","addressRegion":"الغربية","addressCountry":"EG"},"sameAs":["https://www.youtube.com/@LevelZeroArabic","https://www.youtube.com/@HanabiAnimeAR","https://www.youtube.com/@clutchlaqta","https://www.youtube.com/@KhalfElKader","https://www.youtube.com/@hekayatelnas_tv","https://www.youtube.com/@tawazun_tv"]}
+{"@context":"https://schema.org","@type":"Person","name":"عبدالعزيز محمد عبدالعزيز أبوعتاقي","alternateName":["Abdulaziz Mohamed Abdelaziz Abo Etaky","Abdulaziz Abo Etaky","عبدالعزيز أبوعتاقي"],"jobTitle":"مطوّر ومصمم مواقع","description":"يبني مواقع وإعلانات فيديو للنشاطات والشركات المصرية: موقع سريع، إعلان ٣٠ ثانية، وملف على جوجل. التسليم ٥ أيام.","url":"https://abdulazizaboetaky.github.io/","image":"https://abdulazizaboetaky.github.io/img/hero-poster.jpg","telephone":"+201037920479","email":"abdulazezmmm89@gmail.com","address":{"@type":"PostalAddress","addressLocality":"طنطا","addressRegion":"الغربية","addressCountry":"EG"}}
 </script>
 <script>
 (function(){
