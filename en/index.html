@@ -84,18 +84,6 @@ section{padding:clamp(56px,8vw,104px) 0}
 .go{display:inline-flex;align-items:center;gap:8px;font-weight:800;color:var(--acc);margin-top:4px}
 .go:hover{color:var(--acc2)}
 .go svg{width:16px;height:16px}
-/* reel */
-.reel{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-.clip{display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#101012;transition:border-color .2s,transform .2s}
-.clip:hover{border-color:rgba(233,180,76,.5);transform:translateY(-2px)}
-.clip .thumb{position:relative;aspect-ratio:16/9;background:#15151a;overflow:hidden}
-.clip .thumb img{width:100%;height:100%;object-fit:cover}
-.clip .play{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.45))}
-.clip .play span{width:42px;height:42px;border-radius:999px;background:rgba(255,255,255,.92);display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.4)}
-.clip .play svg{width:16px;height:16px;fill:#12100c;margin-inline-start:2px}
-.clip .txt{padding:12px 13px 14px;display:grid;gap:5px}
-.clip .ch{font-size:12.5px;font-weight:800;color:var(--acc);letter-spacing:.02em}
-.clip .t{font-size:14.5px;line-height:1.45;color:#e9e4dc;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 /* process */
 .steps{display:grid;gap:18px;counter-reset:s}
 .step{display:grid;gap:8px;padding:22px 22px 24px;border:1px solid var(--line);border-radius:var(--r);background:rgba(255,255,255,.025)}
@@ -120,7 +108,6 @@ footer a:hover{color:var(--ink)}
   .demos{grid-template-columns:repeat(2,1fr)}
   .demos .demo:first-child{grid-column:1 / -1}
   .demos .demo:first-child .shot img{aspect-ratio:16/8.2}
-  .reel{grid-template-columns:repeat(3,1fr);gap:16px}
   .steps{grid-template-columns:repeat(3,1fr)}
   .contact .wrap{grid-template-columns:1.15fr .85fr;align-items:center;gap:40px}
 }
@@ -137,7 +124,7 @@ footer a:hover{color:var(--ink)}
     <a class="brand" href="/en/"><i aria-hidden="true"></i> Abdulaziz Abo Etaky</a>
     <nav>
       <a href="#work">Sites</a>
-      <a href="#reel">Published work</a>
+      <a href="#deliver">What you get</a>
       <a href="#how">Process</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -150,8 +137,8 @@ footer a:hover{color:var(--ink)}
   <video class="hero-vid" id="heroVid" muted loop playsinline preload="none" poster="/img/hero-poster.jpg" aria-hidden="true" tabindex="-1"></video>
   <div class="wrap">
     <span class="tag"><b>Tanta, Egypt</b> · Web design &amp; build</span>
-    <h1>I build websites that make Egyptian businesses <em>sell online</em>.</h1>
-    <p>Design and build from scratch: fast pages, Arabic and English, every button working. For businesses that want customers, not just a look.</p>
+    <h1>I build websites and video ads that bring Egyptian businesses <em>customers</em>.</h1>
+    <p>A fast site that shows up on Google, and a 30-second ad that stops the scroll. For businesses that want customers, not just a look.</p>
     <div class="cta">
       <a class="btn btn-p" href="https://wa.me/201037920479?text=Hi%20Abdulaziz%2C%20I%20saw%20your%20work%20and%20want%20to%20know%20more" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.48 1.34 5L2 22l5.2-1.36a9.9 9.9 0 0 0 4.84 1.25h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm5.8 14.06c-.24.68-1.4 1.3-1.93 1.35-.5.05-.98.23-2.8-.58-2.2-.98-3.6-3.28-3.7-3.43-.1-.15-.9-1.2-.9-2.3 0-1.08.57-1.6.77-1.83.2-.22.44-.28.6-.28h.42c.14 0 .32-.05.5.38.18.44.63 1.53.68 1.64.06.12.1.25.02.4-.08.16-.14.25-.28.4-.14.15-.3.33-.42.44-.14.13-.28.28-.12.55.16.27.7 1.15 1.5 1.86 1.03.92 1.9 1.2 2.17 1.34.27.13.42.11.58-.07.16-.18.68-.79.86-1.06.18-.27.36-.22.6-.13.25.09 1.55.73 1.82.86.27.14.45.2.51.31.06.11.06.65-.18 1.33Z"/></svg>
@@ -163,10 +150,10 @@ footer a:hover{color:var(--ink)}
       </a>
     </div>
     <div class="stats">
-      <span><b>3</b> live sites</span>
-      <span><b>6</b> channels with published work</span>
+      <span><b>6</b> sites built in code</span>
+      <span>Site <b>+</b> 30-second ad</span>
       <span>Arabic <b>+</b> English</span>
-      <span>Whole page: <b>30</b> KB</span>
+      <span>Delivered in <b>5</b> days</span>
     </div>
   </div>
 </section>
@@ -174,83 +161,100 @@ footer a:hover{color:var(--ink)}
 <section id="work">
   <div class="wrap">
     <div class="head">
-      <div class="eyebrow">Build demos</div>
-      <h2>Live sites you can open right now.</h2>
-      <p>These are demos we designed and built ourselves as a sample of our work, not clients. Every link opens the real site, with no invented numbers or claims.</p>
+      <div class="eyebrow">Real work</div>
+      <h2>Six sites, live right now.</h2>
+      <p>Every one is built in code, and every link opens the real site. Each card says exactly what it is: a trial site for the client, a redesign of an existing company site, or a build demo.</p>
     </div>
     <div class="demos">
       <article class="demo">
         <div class="shot">
-          <img src="/img/demo-profitfit.jpg" width="900" height="562" alt="Screenshot of the ProFit Fitness site, a gym in Tanta" loading="lazy" decoding="async">
+          <img src="/img/site-ebn.jpg" width="760" height="368" alt="Screenshot of the Ibn El-Mohandes restaurant site" loading="lazy" decoding="async">
+          <span class="badge">Trial site for the client</span>
+        </div>
+        <div class="body">
+          <span class="meta">Restaurant · Tanta</span>
+          <h3>Ibn El-Mohandes Restaurant</h3>
+          <p>Full priced menu, a contact page, and order buttons that go straight from the site.</p>
+          <a class="go" href="https://ebn-elmohandes.surge.sh/" target="_blank" rel="noopener">Open the site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+      </article>
+      <article class="demo">
+        <div class="shot">
+          <img src="/img/site-alalmania.jpg" width="760" height="368" alt="Screenshot of the Al-Almania pest control site" loading="lazy" decoding="async">
+          <span class="badge">Redesign of an existing company site</span>
+        </div>
+        <div class="body">
+          <span class="meta">Pest control · Tanta, Cairo, Alexandria</span>
+          <h3>Al-Almania Pest Control</h3>
+          <p>Services, areas, articles and an FAQ, with free inspection booking, call and WhatsApp.</p>
+          <a class="go" href="https://alalmania.netlify.app/" target="_blank" rel="noopener">Open the site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+      </article>
+      <article class="demo">
+        <div class="shot">
+          <img src="/img/site-germanappliance.jpg" width="760" height="368" alt="Screenshot of the German appliance repair site" loading="lazy" decoding="async">
+          <span class="badge">Build demo</span>
+        </div>
+        <div class="body">
+          <span class="meta">Home appliance repair · Egypt</span>
+          <h3>German Appliance Repair</h3>
+          <p>Visit booking by appliance type, order tracking, plus services, areas and FAQ pages.</p>
+          <a class="go" href="https://german-homecare-eg.surge.sh/" target="_blank" rel="noopener">Open the site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+      </article>
+      <article class="demo">
+        <div class="shot">
+          <img src="/img/site-44cafe.jpg" width="760" height="368" alt="Screenshot of the 44 CAFE site" loading="lazy" decoding="async">
+          <span class="badge">Build demo</span>
+        </div>
+        <div class="body">
+          <span class="meta">Cafe · Zagazig</span>
+          <h3>44 CAFE</h3>
+          <p>Menu and hours, a WhatsApp order button, and a fixed call bar on mobile.</p>
+          <a class="go" href="https://44cafe-zagazig-irw.surge.sh/" target="_blank" rel="noopener">Open the site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+      </article>
+      <article class="demo">
+        <div class="shot">
+          <img src="/img/site-maxgym.jpg" width="760" height="368" alt="Screenshot of the Max gym site" loading="lazy" decoding="async">
           <span class="badge">Build demo</span>
         </div>
         <div class="body">
           <span class="meta">Gym · Tanta</span>
-          <h3>ProFit Fitness</h3>
-          <p>Gym profile page: programs, opening hours and a WhatsApp button for membership.</p>
-          <a class="go" href="https://profitfit-tanta-gym.surge.sh/" target="_blank" rel="noopener">Open the site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+          <h3>Max gym</h3>
+          <p>Gym photos and membership details, with a direct number to call.</p>
+          <a class="go" href="https://maxgym-tanta-su5.surge.sh/" target="_blank" rel="noopener">Open the site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
         </div>
       </article>
       <article class="demo">
         <div class="shot">
-          <img src="/img/demo-almaksoud.jpg" width="900" height="562" alt="Screenshot of the Almaksoud Furniture site in Tanta" loading="lazy" decoding="async">
+          <img src="/img/site-alnoor.jpg" width="760" height="368" alt="Screenshot of the Al-Noor clinic site" loading="lazy" decoding="async">
           <span class="badge">Build demo</span>
         </div>
         <div class="body">
-          <span class="meta">Furniture showroom · Tanta</span>
-          <h3>Almaksoud Furniture</h3>
-          <p>Showroom catalogue by section and room, with photos from the floor and direct WhatsApp contact.</p>
-          <a class="go" href="https://almaksoud-furniture-tanta.surge.sh/" target="_blank" rel="noopener">Open the site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-        </div>
-      </article>
-      <article class="demo">
-        <div class="shot">
-          <img src="/img/demo-elsamah.jpg" width="900" height="562" alt="Screenshot of the Elsamah Office Furniture site" loading="lazy" decoding="async">
-          <span class="badge">Build demo</span>
-        </div>
-        <div class="body">
-          <span class="meta">Office furniture · Tanta</span>
-          <h3>Elsamah Office Furniture</h3>
-          <p>Office fit-out page: product sections and a quote request in two steps.</p>
-          <a class="go" href="https://elsamah-office-furniture-tanta.surge.sh/" target="_blank" rel="noopener">Open the site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+          <span class="meta">Clinic · Tanta</span>
+          <h3>Al-Noor Clinic</h3>
+          <p>The clinic page with booking and a one-step way to ask about appointments.</p>
+          <a class="go" href="https://ayadaalnwr-tanta-446.surge.sh/" target="_blank" rel="noopener">Open the site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
         </div>
       </article>
     </div>
   </div>
 </section>
 
-<section id="reel">
+<!-- ADS-SLOT: video ads section goes here once the ad file is delivered -->
+
+<section id="deliver">
   <div class="wrap">
     <div class="head">
-      <div class="eyebrow">Published work</div>
-      <h2>Videos on channels that are running.</h2>
-      <p>Content we produce and publish on our own channels. Every card opens the video itself.</p>
+      <div class="eyebrow">What you get</div>
+      <h2>One complete package, not scattered pieces.</h2>
+      <p>The scope is clear from day one, and delivery takes 5 days.</p>
     </div>
-    <div class="reel">
-      <a class="clip" href="https://www.youtube.com/watch?v=M24T1ezX6L4" target="_blank" rel="noopener">
-        <div class="thumb"><img src="https://i.ytimg.com/vi/M24T1ezX6L4/hqdefault.jpg" width="480" height="360" alt="" loading="lazy" decoding="async"><div class="play"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></div></div>
-        <div class="txt"><span class="ch">Hekayat Al Nas</span><span class="t">She sold all her gold to educate her son, then cried at what he did seven years later</span></div>
-      </a>
-      <a class="clip" href="https://www.youtube.com/watch?v=dRnRMUEoTkk" target="_blank" rel="noopener">
-        <div class="thumb"><img src="https://i.ytimg.com/vi/dRnRMUEoTkk/hqdefault.jpg" width="480" height="360" alt="" loading="lazy" decoding="async"><div class="play"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></div></div>
-        <div class="txt"><span class="ch">Tawazun</span><span class="t">Four words that sum up healthy eating</span></div>
-      </a>
-      <a class="clip" href="https://www.youtube.com/watch?v=kBZhX1gc71E" target="_blank" rel="noopener">
-        <div class="thumb"><img src="https://i.ytimg.com/vi/kBZhX1gc71E/hqdefault.jpg" width="480" height="360" alt="" loading="lazy" decoding="async"><div class="play"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></div></div>
-        <div class="txt"><span class="ch">Raseed</span><span class="t">One design sold worldwide: print on demand step by step</span></div>
-      </a>
-      <a class="clip" href="https://www.youtube.com/watch?v=N8EIzmf1Yng" target="_blank" rel="noopener">
-        <div class="thumb"><img src="https://i.ytimg.com/vi/N8EIzmf1Yng/hqdefault.jpg" width="480" height="360" alt="" loading="lazy" decoding="async"><div class="play"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></div></div>
-        <div class="txt"><span class="ch">Level Zero</span><span class="t">Publish a book with no inventory: six steps from idea to launch</span></div>
-      </a>
-      <a class="clip" href="https://www.youtube.com/watch?v=LP5THhmEkCI" target="_blank" rel="noopener">
-        <div class="thumb"><img src="https://i.ytimg.com/vi/LP5THhmEkCI/hqdefault.jpg" width="480" height="360" alt="" loading="lazy" decoding="async"><div class="play"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></div></div>
-        <div class="txt"><span class="ch">Khalf Al Kader</span><span class="t">She travelled to save her dragon, but did she know him?</span></div>
-      </a>
-      <a class="clip" href="https://www.youtube.com/watch?v=0nDDax4YSKk" target="_blank" rel="noopener">
-        <div class="thumb"><img src="https://i.ytimg.com/vi/0nDDax4YSKk/hqdefault.jpg" width="480" height="360" alt="" loading="lazy" decoding="async"><div class="play"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></div></div>
-        <div class="txt"><span class="ch">Hanabi</span><span class="t">An unbeatable king defeated by a blind girl: Meruem and Komugi</span></div>
-      </a>
+    <div class="steps">
+      <div class="step"><b>01</b><h3>Your site</h3><p>A fast page in Arabic and English, every button working, and it shows up on Google.</p></div>
+      <div class="step"><b>02</b><h3>A 30-second video</h3><p>An ad for your business, ready to post on Facebook, Instagram and TikTok.</p></div>
+      <div class="step"><b>03</b><h3>Your Google profile</h3><p>Your business listed on Google Maps, so people who search for you find you.</p></div>
     </div>
   </div>
 </section>
@@ -306,7 +310,7 @@ footer a:hover{color:var(--ink)}
 </footer>
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Abdulaziz Mohamed Abdelaziz Abo Etaky","alternateName":["عبدالعزيز محمد عبدالعزيز أبوعتاقي","Abdulaziz Abo Etaky"],"jobTitle":"Web designer and developer","description":"Builds websites for Egyptian businesses: design and build, Arabic and English, fast on mobile.","url":"https://abdulazizaboetaky.github.io/en/","image":"https://abdulazizaboetaky.github.io/img/hero-poster.jpg","telephone":"+201037920479","email":"abdulazezmmm89@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Tanta","addressRegion":"Gharbia","addressCountry":"EG"},"sameAs":["https://www.youtube.com/@LevelZeroArabic","https://www.youtube.com/@HanabiAnimeAR","https://www.youtube.com/@clutchlaqta","https://www.youtube.com/@KhalfElKader","https://www.youtube.com/@hekayatelnas_tv","https://www.youtube.com/@tawazun_tv"]}
+{"@context":"https://schema.org","@type":"Person","name":"Abdulaziz Mohamed Abdelaziz Abo Etaky","alternateName":["عبدالعزيز محمد عبدالعزيز أبوعتاقي","Abdulaziz Abo Etaky"],"jobTitle":"Web designer and developer","description":"Builds websites and video ads for Egyptian businesses: a fast site, a 30-second ad, and a Google profile. Delivered in 5 days.","url":"https://abdulazizaboetaky.github.io/en/","image":"https://abdulazizaboetaky.github.io/img/hero-poster.jpg","telephone":"+201037920479","email":"abdulazezmmm89@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Tanta","addressRegion":"Gharbia","addressCountry":"EG"}}
 </script>
 <script>
 (function(){
